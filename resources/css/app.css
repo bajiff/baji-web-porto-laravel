@@ -1,0 +1,50 @@
+@import 'tailwindcss';
+@import '@fortawesome/fontawesome-free/css/all.min.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-primary: #3b82f6;
+    --breakpoint-3xl: 1920px;
+    --shadow-neo: 6px 6px 0px #1F1F1F;
+    --shadow-neo-sm: 4px 4px 0px #1F1F1F;
+
+    /* ? Mendaftarkan Custom Color Palette */
+    --color-neo-dark1: #1F1F1F;
+    --color-neo-dark2: #3C3C3C;
+    --color-neo-green: #00FFAB;
+    --color-neo-gray: #C4C4C4;
+    --color-neo-orange: #FF3D00;
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.marquee {
+    display: flex;
+    width: max-content;
+    animation: marquee 10s linear infinite;
+}
+
+.animate-marquee {
+    display: flex;
+    width: max-content;
+    /* Ubah angka 15s menjadi lebih besar jika ingin jalannya lebih lambat & elegan */
+    animation: marquee 15s linear infinite; 
+}
+
+/* Efek tambahan: Animasi berhenti saat di-hover user */
+.animate-marquee:hover {
+    animation-play-state: paused;
+}

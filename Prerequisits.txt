@@ -1,0 +1,20 @@
+Latihan:
+Silakan mengerjakan veiw untuk halaman website portfolio yang terdiri dari halaman:
+1. Home
+2. About
+3. Education
+4. Project
+
+Silakan mengubah berbagai view yang ada pada project dengan memanfaatkan fitur blade templating.
+Menggunakan kode yang maintenable.
+Reusable.
+Dengan struktur folder yang mudah di gunakan.
+
+
+Sebelum mengerjakan tugas di atas tolong
+
+Jelaskan asal-usulnya si laravel tersebut dan mengapa penting, serta kelebihan dan kekurangan di dunia industri.
+Jangan hanya memberikan analogi sederhananya saja tetapi juga memberikan studi kasus nyata dari analogi tersebut.
+Jadi misal "Kita punya sebuah wadah dengan nama 'telurGacor' yang hanya berisi kumpulan telur dan tidak boleh di isi dengan beras begitupun di pemrograman, di dunia pemrograman ada yang namanya variabel, variabel itu layaknya seperti wadah tadi yaitu kita kasih nama dulu variabelnya dan didalam wadah itu hanya berisi angka saja, tidak bisa berisi angka dan huruf".
+Serta belajar fundamental laravel terlebih dahulu sebelum mengerjakan tugas ini.
+Dan outputnya saya bisa membuat web portfolio dengan tema neobrutalism.
