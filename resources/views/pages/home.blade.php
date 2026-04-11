@@ -96,5 +96,9 @@
         <x-sections.about>
             
         </x-sections.about>
+        
+        <x-sections.education>
+            
+        </x-sections.education>
     </div>
 @endsection
