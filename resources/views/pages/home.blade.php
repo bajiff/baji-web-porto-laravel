@@ -100,5 +100,8 @@
         <x-sections.education>
             
         </x-sections.education>
+        <x-sections.projects>
+            
+        </x-sections.projects>
     </div>
 @endsection
