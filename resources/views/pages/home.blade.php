@@ -7,7 +7,7 @@
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12 relative">
         
         <div class="bg-neo-orange p-8 border-4 border-neo-dark1 shadow-neo flex flex-col justify-center">
-            <div class="inline-block bg-white text-neo-dark1 border-2 border-neo-dark1 px-3 py-1 font-bold text-sm mb-6 shadow-neo-sm self-start uppercase">
+            <div class="inline-block bg-white border-4 text-neo-dark1  border-neo-dark1 shadow-neo-dark1 px-6 py-3 font-bold text-sm mb-6 hover:-translate-y-1 hover:shadow-neo transition-all text-center  self-start uppercase">
                 Newbie Tier
             </div>
             
@@ -21,8 +21,11 @@
             </p>
             
             <div class="flex space-x-4">
-                <a href="#projects" class="bg-neo-green text-neo-dark1 border-4 border-neo-dark1 px-6 py-3 font-black text-lg uppercase hover:-translate-y-1 hover:shadow-neo transition-all text-center">
-                    Lihat Quest Log
+                <a href="https://drive.google.com/file/d/1kLtqf1xFAP-_zzxDKj-e1S6dFtGnB_pR/view?usp=drive_link" target="_blank" class="bg-neo-green text-neo-dark1 border-4 border-neo-dark1 px-6 py-3 font-black text-lg uppercase hover:-translate-y-1 hover:shadow-neo transition-all text-center">
+                    Download CV
+                </a>
+                <a href="#about" class="bg-white text-neo-dark1 border-4 border-neo-dark1 px-6 py-3 font-black text-lg uppercase hover:-translate-y-1 hover:shadow-neo transition-all text-center">
+                    Quest Log
                 </a>
                 <a href="#about" class="bg-white text-neo-dark1 border-4 border-neo-dark1 px-6 py-3 font-black text-lg uppercase hover:-translate-y-1 hover:shadow-neo transition-all text-center">
                     Identitas
@@ -43,83 +46,52 @@
     </div>
 
     <div class="bg-neo-green border-4 border-neo-dark1 py-4 mb-12 overflow-hidden shadow-neo">
-        <div class="animate-marquee flex whitespace-nowrap text-3xl font-black uppercase text-neo-dark1 items-center cursor-default">
-            <div class="flex space-x-12 px-6 items-center">
-                <span><i class="fa-brands fa-react text-blue-800"></i></span>
-                <span><i class="fa-brands fa-laravel text-red-500"></i></span>
-                <span><i class="fa-brands fa-tailwind-css text-sky-600"></i></span>
-                <span><i class="fa-brands fa-js text-yellow-400"></i></span>
-                <span><i class="fa-brands fa-node-js"></i></span>
-                <span><i class="fa-brands fa-github"></i></span>
-                <span><i class="fa-brands fa-bootstrap text-purple-700"></i></span>
-                <span><i class="fa-brands fa-html5 text-red-600"></i></span>
-                <span><i class="fa-brands fa-css3-alt text-blue-500"></i></span>
-                <span><i class="fa-brands fa-php text-purple-700"></i></span>
-                <span><i class="fa-brands fa-git-alt"></i></span>
-                <span><i class="fa-brands fa-linux"></i></span>
-                <span><i class="fa-brands fa-windows text-sky-400"></i></span>
-                <span><i class="fa-solid fa-terminal"></i></span>
-                <span><i class="fa-brands fa-docker text-blue-400"></i></span>
-                <span><i class="fa-solid fa-shield-halved text-red-500"></i></span>
-                <span><i class="fa-solid fa-database"></i></span>
-            </div>
-
-            <div class="flex space-x-12 px-6 items-center">
-                <span><i class="fa-brands fa-react text-blue-800"></i></span>
-                <span><i class="fa-brands fa-laravel text-red-500"></i></span>
-                <span><i class="fa-brands fa-tailwind-css text-sky-600"></i></span>
-                <span><i class="fa-brands fa-js text-yellow-400"></i></span>
-                <span><i class="fa-brands fa-node-js"></i></span>
-                <span><i class="fa-brands fa-github"></i></span>
-                <span><i class="fa-brands fa-bootstrap text-purple-700"></i></span>
-                <span><i class="fa-brands fa-html5 text-red-600"></i></span>
-                <span><i class="fa-brands fa-css3-alt text-blue-500"></i></span>
-                <span><i class="fa-brands fa-php text-purple-700"></i></span>
-                <span><i class="fa-brands fa-git-alt"></i></span>
-                <span><i class="fa-brands fa-linux"></i></span>
-                <span><i class="fa-brands fa-windows text-sky-400"></i></span>
-                <span><i class="fa-solid fa-terminal"></i></span>
-                <span><i class="fa-brands fa-docker text-blue-400"></i></span>
-                <span><i class="fa-solid fa-shield-halved text-red-500"></i></span>
-                <span><i class="fa-solid fa-database"></i></span>
-            </div>
-        </div>
+        <x-ui.tech-marquee 
+            speed="15s"
+            :icons="[
+                ['class' => 'fa-brands fa-react', 'color' => 'text-blue-800'],
+                ['class' => 'fa-brands fa-laravel', 'color' => 'text-red-500'],
+                ['class' => 'fa-brands fa-js', 'color' => 'text-yellow-400'],
+                ['class' => 'fa-brands fa-node-js'],
+                ['class' => 'fa-brands fa-github'],
+                ['class' => 'fa-brands fa-bootstrap', 'color' => 'text-purple-700'],
+                ['class' => 'fa-brands fa-html5', 'color' => 'text-red-600'],
+                ['class' => 'fa-brands fa-css3-alt', 'color' => 'text-blue-500'],
+                ['class' => 'fa-brands fa-php', 'color' => 'text-purple-700'],
+                ['class' => 'fa-brands fa-git-alt'],
+                ['class' => 'fa-brands fa-linux'],
+                ['class' => 'fa-brands fa-windows', 'color' => 'text-sky-400'],
+                ['class' => 'fa-solid fa-terminal'],
+                ['class' => 'fa-brands fa-docker', 'color' => 'text-blue-400'],
+                ['class' => 'fa-solid fa-shield-halved', 'color' => 'text-red-500'],
+                ['class' => 'fa-solid fa-database'],
+            ]"
+        />
     </div>
 
-    <div class="mb-8">
-        <h2 class="text-4xl font-black uppercase mb-6 text-neo-dark1 flex items-center">
-            <span class="bg-neo-orange border-4 border-neo-dark1 px-4 py-2 shadow-neo-sm mr-4">🔥</span>
-            Recent Quests
-        </h2>
-        
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            
-            <div class="bg-white border-4 border-neo-dark1 p-6 shadow-neo hover:-translate-y-2 transition-transform flex flex-col">
-                <div class="bg-neo-dark1 text-white text-xs font-bold uppercase px-2 py-1 self-start mb-4">Web System</div>
-                <h3 class="text-2xl font-black mb-2">Sistem Integrasi BaGYM</h3>
-                <p class="font-bold text-sm mb-4 grow">Membangun infrastruktur website operasional untuk pusat kebugaran.</p>
-                <div class="border-t-4 border-neo-dark1 pt-4 mt-auto">
-                    <a href="/project" class="font-black uppercase hover:text-neo-orange">Detail &rarr;</a>
-                </div>
-            </div>
+        <x-sections.recent-quests title="Recent Quests">
 
-            <div class="bg-neo-gray border-4 border-neo-dark1 p-6 shadow-neo hover:-translate-y-2 transition-transform flex flex-col">
-                <div class="bg-neo-dark1 text-white text-xs font-bold uppercase px-2 py-1 self-start mb-4">Automation</div>
-                <h3 class="text-2xl font-black mb-2">Puskesmas Bot</h3>
-                <p class="font-bold text-sm mb-4 grow">Pengembangan WhatsApp Chatbot untuk otomatisasi layanan informasi Puskesmas.</p>
-                <div class="border-t-4 border-neo-dark1 pt-4 mt-auto">
-                    <a href="/project" class="font-black uppercase hover:text-neo-orange">Detail &rarr;</a>
-                </div>
-            </div>
+            <x-ui.card 
+                title="Sistem Integrasi BaGYM"
+                category="Web System"
+                description="Membangun infrastruktur website operasional untuk pusat kebugaran."
+                bg="bg-white"
+            />
 
-            <div class="bg-neo-green border-4 border-neo-dark1 p-6 shadow-neo hover:-translate-y-2 transition-transform flex flex-col">
-                <div class="bg-neo-dark1 text-white text-xs font-bold uppercase px-2 py-1 self-start mb-4">Booking System</div>
-                <h3 class="text-2xl font-black mb-2">Baji Barbershop</h3>
-                <p class="font-bold text-sm mb-4 grow">Sistem informasi reservasi modern untuk manajemen antrean barbershop.</p>
-                <div class="border-t-4 border-neo-dark1 pt-4 mt-auto">
-                    <a href="/project" class="font-black uppercase hover:text-neo-orange">Detail &rarr;</a>
-                </div>
-            </div>
-        </div>
+            <x-ui.card 
+                title="Puskesmas Bot"
+                category="Automation"
+                description="Pengembangan WhatsApp Chatbot untuk otomatisasi layanan informasi Puskesmas."
+                bg="bg-neo-gray"
+            />
+
+            <x-ui.card 
+                title="Baji Barbershop"
+                category="Booking System"
+                description="Sistem informasi reservasi modern untuk manajemen antrean barbershop."
+                bg="bg-neo-green"
+            />
+
+        </x-sections.recent-quests>
     </div>
 @endsection
