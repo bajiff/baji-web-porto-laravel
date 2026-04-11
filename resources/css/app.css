@@ -20,6 +20,7 @@
     --color-neo-green: #00FFAB;
     --color-neo-gray: #C4C4C4;
     --color-neo-orange: #FF3D00;
+    --spacing-avatar-card: 400px;
 }
 
 @keyframes marquee {

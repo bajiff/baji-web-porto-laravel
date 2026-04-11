@@ -21,7 +21,7 @@
             </p>
             
             <div class="flex space-x-4">
-                <a href="https://drive.google.com/file/d/1kLtqf1xFAP-_zzxDKj-e1S6dFtGnB_pR/view?usp=drive_link" target="_blank" class="bg-neo-green text-neo-dark1 border-4 border-neo-dark1 px-6 py-3 font-black text-lg uppercase hover:-translate-y-1 hover:shadow-neo transition-all text-center">
+                <a href="https://drive.google.com/file/d/1kLtqf1xFAP-_zzxDKj-e1S6dFtGnB_pR/view?usp=sharing" target="_blank" class="bg-neo-green text-neo-dark1 border-4 border-neo-dark1 px-6 py-3 font-black text-lg uppercase hover:-translate-y-1 hover:shadow-neo transition-all text-center">
                     Download CV
                 </a>
                 <a href="#about" class="bg-white text-neo-dark1 border-4 border-neo-dark1 px-6 py-3 font-black text-lg uppercase hover:-translate-y-1 hover:shadow-neo transition-all text-center">
@@ -33,7 +33,7 @@
             </div>
         </div>
 
-        <div class="bg-neo-gray border-4 border-neo-dark1 shadow-neo flex items-center justify-center min-h-[400px] relative overflow-hidden group">
+        <div class="bg-neo-gray border-4 border-neo-dark1 shadow-neo flex items-center justify-center min-h-avatar-card relative overflow-hidden group">
             <div class="absolute top-4 right-4 w-12 h-12 bg-neo-green border-4 border-neo-dark1 rounded-full"></div>
             <div class="absolute bottom-8 left-8 w-16 h-16 bg-neo-orange border-4 border-neo-dark1 rotate-12"></div>
             
@@ -93,5 +93,8 @@
             />
 
         </x-sections.recent-quests>
+        <x-sections.about>
+            
+        </x-sections.about>
     </div>
 @endsection
