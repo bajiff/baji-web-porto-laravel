@@ -83,7 +83,27 @@
                     </a>
                   </div>
                 </div>
-            </div>
 
+            <div class="bg-neo-gray border-4 border-neo-dark1 p-6 shadow-neo hover:-translate-y-2 transition-transform flex flex-col group">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="bg-neo-dark1 text-white text-xs font-bold uppercase px-2 py-1 shadow-neo-sm">Rank SS Quest</div>
+                    <a href="#" class="text-neo-dark1 hover:text-neo-orange"><i class="fa-solid fa-flask text-2xl"></i></a>
+                </div>
+                <h3 class="text-3xl font-black mb-2 text-neo-dark1 group-hover:text-neo-orange transition-colors">Baji Barbershop</h3>
+                <p class="font-bold text-lg mb-4 text-neo-dark1 grow">
+                Sistem informasi reservasi modern untuk manajemen antrean barbershop. Guna mempermudah antrian dan pengelolaan keuangan
+                </p>
+                <div class="flex flex-wrap justify-between items-center gap-2 mt-auto border-t-4 border-neo-dark1 pt-4">
+                  <div>
+                      <span class="inline-block bg-white border-2 text-neo-dark1 border-neo-dark1 shadow-neo-dark1 px-2 font-bold text-sm -translate-y-1 shadow-neo hover:translate-y-0 hover:shadow-none transition-all text-center self-start uppercase">Booking System</span>
+
+                      <span class="inline-block bg-white border-2 text-neo-dark1 border-neo-dark1 shadow-neo-dark1 px-2 font-bold text-sm -translate-y-1 shadow-neo hover:translate-y-0 hover:shadow-none transition-all text-center self-start uppercase">CRUD Admin</span>
+                  </div>
+                    <a href="/project" class="font-black uppercase hover:text-neo-orange">
+                        Detail →
+                    </a>
+                  </div>
+                </div>
+            </div>
         </div>
     </section>

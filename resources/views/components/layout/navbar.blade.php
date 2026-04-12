@@ -9,7 +9,7 @@
 
       <ul class="flex space-x-6 text-lg font-bold border-2 border-neo-dark1 bg-white px-4 py-2 shadow-neo-sm">
           <li>
-              <a href="/" class="hover:bg-neo-dark1 hover:text-neo-green transition-colors px-2 py-1">Home</a>
+              <a href="#home" class="hover:bg-neo-dark1 hover:text-neo-green transition-colors px-2 py-1">Home</a>
           </li>
           <li>
               <a href="#about" class="hover:bg-neo-dark1 hover:text-neo-green transition-colors px-2 py-1">About</a>

@@ -32,38 +32,12 @@
         />
     </div>
 
-        <x-sections.recent-quests title="Recent Quests">
+    <x-sections.about>
+    </x-sections.about>
 
-            <x-ui.card 
-                title="Sistem Integrasi BaGYM"
-                category="Web System"
-                description="Membangun infrastruktur website operasional untuk pusat kebugaran."
-                bg="bg-white"
-            />
-
-            <x-ui.card 
-                title="Puskesmas Bot"
-                category="Automation"
-                description="Pengembangan WhatsApp Chatbot untuk otomatisasi layanan informasi Puskesmas."
-                bg="bg-neo-gray"
-            />
-
-            <x-ui.card 
-                title="Baji Barbershop"
-                category="Booking System"
-                description="Sistem informasi reservasi modern untuk manajemen antrean barbershop."
-                bg="bg-neo-green"
-            />
-
-        </x-sections.recent-quests>
-        <x-sections.about>
-            
-        </x-sections.about>
-        <x-sections.education>
-            
-        </x-sections.education>
-        <x-sections.projects>
-
-        </x-sections.projects>
-    </div>
+    <x-sections.education>
+    </x-sections.education>
+    
+    <x-sections.projects>
+    </x-sections.projects>
 @endsection

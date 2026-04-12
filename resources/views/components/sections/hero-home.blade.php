@@ -1,4 +1,4 @@
-    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12 relative">
+    <div id="home" class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12 relative">
         
         <div class="bg-neo-orange p-8 border-neo-dark1 shadow-neo flex flex-col justify-center">
             <div class="inline-block bg-white border-4 text-neo-dark1 border-neo-dark1 shadow-neo-dark1 px-6 py-3 font-bold text-sm mb-6 -translate-y-1 shadow-neo hover:translate-y-0 hover:shadow-none transition-all text-center self-start uppercase">
@@ -33,7 +33,11 @@
             
             <div class="text-center z-10">
                 <h2 class="text-3xl font-black text-neo-dark1 bg-white border-4 border-neo-dark1 p-4 shadow-neo-sm -rotate-2 group-hover:rotate-0 transition-transform">
-                    [ INSERT AVATAR ]
+                <img 
+                    src="{{ asset('images/avatar.png') }}" 
+                    alt="Foto Profil Tuan Baji" 
+                    class="w-full h-auto object-cover border-4 border-neo-dark1 shadow-neo-sm  hover:rotate-0 transition-transform duration-300"
+                >
                 </h2>
             </div>
         </div>
