@@ -7,7 +7,7 @@
         <div class="relative border-l-8 border-neo-dark1 ml-4 pl-8 space-y-12">
             
             <div class="relative bg-white border-4 border-neo-dark1 p-6 shadow-neo hover:-translate-x-2 transition-transform">
-                <div class="absolute -left-[44px] top-6 w-6 h-6 bg-neo-green border-4 border-neo-dark1 rounded-full"></div>
+                <div class="absolute -left-11 top-6 w-6 h-6 bg-neo-green border-4 border-neo-dark1 rounded-full"></div>
                 
                 <div class="bg-neo-dark1 text-white text-xs font-bold uppercase px-2 py-1 self-start inline-block mb-2 shadow-neo-sm">Current Main Quest</div>
                 <h3 class="text-3xl font-black uppercase text-neo-dark1">Universitas Muhammadiyah Cirebon</h3>
@@ -19,7 +19,7 @@
             </div>
 
             <div class="relative bg-neo-gray border-4 border-neo-dark1 p-6 shadow-neo hover:-translate-x-2 transition-transform">
-                <div class="absolute -left-[44px] top-6 w-6 h-6 bg-white border-4 border-neo-dark1 rounded-full"></div>
+                <div class="absolute -left-11 top-6 w-6 h-6 bg-white border-4 border-neo-dark1 rounded-full"></div>
                 
                 <div class="bg-neo-dark1 text-white text-xs font-bold uppercase px-2 py-1 self-start inline-block mb-2 shadow-neo-sm">Guild Duty</div>
                 <h3 class="text-3xl font-black uppercase text-neo-dark1">Lilfatah Education</h3>

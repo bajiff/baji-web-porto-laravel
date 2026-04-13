@@ -20,6 +20,9 @@
           <li>
               <a href="#projects" class="hover:bg-neo-dark1 hover:text-neo-green transition-colors px-2 py-1">Projects</a>
           </li>
+          <li>
+              <a href="#certificates" class="hover:bg-neo-dark1 hover:text-neo-green transition-colors px-2 py-1">Certificates</a>
+          </li>
       </ul>
   </nav>
 </header>

@@ -37,7 +37,7 @@
                     <span class="inline-block bg-white border-2 text-neo-dark1 border-neo-dark1 shadow-neo-dark1 px-2 font-bold text-sm -translate-y-1 shadow-neo hover:translate-y-0 hover:shadow-none transition-all text-center self-start uppercase">Gemini AI</span>
                     <span class="inline-block bg-white border-2 text-neo-dark1 border-neo-dark1 shadow-neo-dark1 px-2 font-bold text-sm -translate-y-1 shadow-neo hover:translate-y-0 hover:shadow-none transition-all text-center self-start uppercase">Prompt Engineering</span>
                     </div>
-                    <a href="/project" class="font-black uppercase hover:text-neo-orange">
+                    <a href="#projects" class="font-black uppercase hover:text-neo-orange">
                         Detail →
                     </a>
                 </div>
@@ -57,7 +57,7 @@
                     <span class="inline-block bg-white border-2 text-neo-dark1 border-neo-dark1 shadow-neo-dark1 px-2 font-bold text-sm -translate-y-1 shadow-neo hover:translate-y-0 hover:shadow-none transition-all text-center self-start uppercase">SQLite</span>
                     <span class="inline-block bg-white border-2 text-neo-dark1 border-neo-dark1 shadow-neo-dark1 px-2 font-bold text-sm -translate-y-1 shadow-neo hover:translate-y-0 hover:shadow-none transition-all text-center self-start uppercase">CRUD Admin</span>
                   </div>
-                  <a href="/project" class="font-black uppercase hover:text-neo-orange">
+                  <a href="#projects" class="font-black uppercase hover:text-neo-orange">
                       Detail →
                   </a>
                 </div>
@@ -78,7 +78,7 @@
 
                       <span class="inline-block bg-white border-2 text-neo-dark1 border-neo-dark1 shadow-neo-dark1 px-2 font-bold text-sm -translate-y-1 shadow-neo hover:translate-y-0 hover:shadow-none transition-all text-center self-start uppercase">Research</span>
                   </div>
-                    <a href="/project" class="font-black uppercase hover:text-neo-orange">
+                    <a href="#projects" class="font-black uppercase hover:text-neo-orange">
                         Detail →
                     </a>
                   </div>
@@ -99,7 +99,7 @@
 
                       <span class="inline-block bg-white border-2 text-neo-dark1 border-neo-dark1 shadow-neo-dark1 px-2 font-bold text-sm -translate-y-1 shadow-neo hover:translate-y-0 hover:shadow-none transition-all text-center self-start uppercase">CRUD Admin</span>
                   </div>
-                    <a href="/project" class="font-black uppercase hover:text-neo-orange">
+                    <a href="#projects" class="font-black uppercase hover:text-neo-orange">
                         Detail →
                     </a>
                   </div>

@@ -40,4 +40,6 @@
     
     <x-sections.projects>
     </x-sections.projects>
+    <x-sections.certificates>
+    </x-sections.certificates>
 @endsection
